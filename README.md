@@ -15,20 +15,19 @@
 ## 多平台：
 01. https://github.com/CKopoer/BiliSail Windows、Android、macOS、iOS，Linux，安卓包比较大71m，支持空降助手，
 02. https://github.com/ucxn/Bili.Libre.Speed Windows、Android、macOS、iOS ，Linux，支持空降助手，
+03. https://github.com/bggRGjQaUbCoE/PiliPlus 多平台
+04. https://github.com/Starfallan/PiliNara PiliPlus分支
 
 ## 安卓端：
-01. https://github.com/10miaomiao/bilimiao2 bilimiao 安卓，
-02. https://github.com/guozhigq/pilipala/ pilipala.安卓/iOS，
-03. https://github.com/orz12/PiliPalaX pilipalaX.安卓/iOS，上面功能有些不同.存档❗
-04. https://github.com/InfinityLoop1308/PipePipe/ pipepipe. 安卓，
-05.  https://github.com/bggRGjQaUbCoE/PiliPlus 多平台
-06. https://github.com/dvc890/MyBilibili 安卓，不支持下载❗随缘更新，
-07. https://github.com/despcy/Bilibili-MusicPlayer 音乐区播放器，
-08. https://github.com/lovetingyuan/minibili 安卓
-09. https://github.com/Starfallan/PiliNara 多平台，PiliPlus分支
-10. https://github.com/jay3-yy/BiliPai 安卓 
-11. https://github.com/naaammme/pilipro 安卓，基于piliplus 2.0.0大小24m，支持跳过广告，x21/默认设置/硬解正常
-12. 
+1. https://github.com/10miaomiao/bilimiao2 bilimiao 安卓，
+2. https://github.com/guozhigq/pilipala/ pilipala.安卓/iOS，
+3. https://github.com/orz12/PiliPalaX pilipalaX.安卓/iOS，上面功能有些不同.存档❗
+4. https://github.com/InfinityLoop1308/PipePipe/ pipepipe. 安卓，
+5. https://github.com/dvc890/MyBilibili 安卓，不支持下载❗随缘更新，
+6. https://github.com/despcy/Bilibili-MusicPlayer 音乐区播放器，
+7. https://github.com/lovetingyuan/minibili 安卓
+8. https://github.com/jay3-yy/BiliPai 安卓
+9. https://github.com/naaammme/pilipro 安卓，基于piliplus 
 
 ## TV端：
 1. https://github.com/qidian55/bilibilitv1.6.6-repair 安卓TV，安卓4.0.4兼容版
