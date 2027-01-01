@@ -12,6 +12,10 @@
 - https://meta.appinn.net/t/topic/77434 同步讨论帖
 - https://bangumi.tv/group/topic/442901 同上
 
+## 多平台：
+01. https://github.com/CKopoer/BiliSail Windows、Android、macOS、iOS，Linux，安卓包比较大71m，支持空降助手，
+02. https://github.com/ucxn/Bili.Libre.Speed Windows、Android、macOS、iOS ，Linux，支持空降助手，
+
 ## 安卓端：
 01. https://github.com/10miaomiao/bilimiao2 bilimiao 安卓，
 02. https://github.com/guozhigq/pilipala/ pilipala.安卓/iOS，
