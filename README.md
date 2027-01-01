@@ -15,8 +15,8 @@
 ## 多平台：
 01. https://github.com/CKopoer/BiliSail Windows、Android、macOS、iOS，Linux，安卓包比较大71m，支持空降助手，
 02. https://github.com/ucxn/Bili.Libre.Speed Windows、Android、macOS、iOS ，Linux，支持空降助手，
-03. https://github.com/bggRGjQaUbCoE/PiliPlus 多平台
-04. https://github.com/Starfallan/PiliNara PiliPlus分支
+03. https://github.com/bggRGjQaUbCoE/PiliPlus Windows、Android、macOS、iOS，Linux
+04. https://github.com/Starfallan/PiliNara PiliPlus分支，Windows、Android、macOS、iOS，Linux
 
 ## 安卓端：
 1. https://github.com/10miaomiao/bilimiao2 bilimiao 安卓，
